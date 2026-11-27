@@ -22,9 +22,13 @@ ISBN 9798162336556
 
 Maha Vajra published this edition at [cyberawaken.com](https://cyberawaken.com/). Compare a PDF copy’s SHA-256 fingerprint with the one on the [version 1.0 page](version-1.0) to verify that the files match byte for byte. The edition credits Maha Vajra as author. A changed copy must still credit Maha Vajra — Cyber Awakening — https://cyberawaken.com/.
 
-[Download the full archive — book, prompt, and articles (ZIP)](Cyber-Awakening-Full-Archive.zip)
+[Download the full archive — book, prompt, articles, and Cyber Anxiety (ZIP)](Cyber-Awakening-Full-Archive.zip)
 
-The archive includes every published PDF, Markdown and EPUB, organized into book/prompt and article folders.
+The archive includes every published PDF, Markdown and EPUB, organized into book/prompt, article, and Cyber Anxiety folders.
+
+## Cyber Anxiety
+
+A practical guide by MahaVajra to AI anxiety, cyber psychosis, and keeping your own judgment. Read the [online program](https://cyberawaken.com/cyber-anxiety.php), or download the [printable PDF](cyber-anxiety/Cyber-Anxiety.pdf) or [EPUB](cyber-anxiety/Cyber-Anxiety.epub).
 
 ## Articles and addendums
 
