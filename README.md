@@ -28,7 +28,7 @@ The archive includes every published PDF, Markdown and EPUB, organized into book
 
 ## Cyber Anxiety
 
-A practical guide by MahaVajra to AI anxiety, cyber psychosis, and keeping your own judgment. Read the [online program](https://cyberawaken.com/cyber-anxiety.php), or download the [printable PDF](cyber-anxiety/Cyber-Anxiety.pdf) or [EPUB](cyber-anxiety/Cyber-Anxiety.epub).
+A practical guide by MahaVajra to worries about AI and what we call cyber psychosis. Revised November 27, 2026. Read [Cyber Anxiety](https://cyberawaken.com/cyber-anxiety.php), [Cyber Psychosis](https://cyberawaken.com/cyber-anxiety/cyber-psychosis), [The Solution](https://cyberawaken.com/cyber-anxiety/solution), or [The Science](https://cyberawaken.com/cyber-anxiety/science). Download the [printable PDF](cyber-anxiety/Cyber-Anxiety.pdf) or [EPUB](cyber-anxiety/Cyber-Anxiety.epub).
 
 ## Articles and addendums
 
